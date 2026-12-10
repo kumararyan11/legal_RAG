@@ -1,4 +1,4 @@
-# Contextual Legal Q&A System (RAG)
+# Contextual Legal Q&A System (RAG)!!!
 
 A retrieval-augmented generation (RAG) application for asking questions
 about a collection of legal documents. It combines keyword and semantic
